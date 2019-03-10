@@ -1,0 +1,3 @@
+- [Intro](https://github.com/zored/qmk_firmware/blob/zored/readme.md#zored-edition)
+- [Details](https://github.com/zored/qmk_firmware/blob/zored/keyboards/ergodox_ez/keymaps/zored/README.md)
+- [Keymap](https://github.com/zored/qmk_firmware/blob/zored/keyboards/ergodox_ez/keymaps/zored/keymap.c)
